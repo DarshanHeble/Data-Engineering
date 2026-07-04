@@ -1,0 +1,26 @@
+sale_id,store_id,store_name,cashier_id,customer_id,product_id,product_name,category,brand,quantity,unit_price,discount_amt,sale_date,sale_time,payment_mode,city,region
+RS001,S001,BigMart Mumbai,CA001,C001,P101,Basmati Rice 5kg,Grocery,India Gate,2,299,0,2024-01-15,10:30,UPI,Mumbai,West
+RS002,S002,BigMart Delhi,CA002,C002,P102,Amul Butter 500g,Dairy,Amul,3,275,20,2024-01-15,11:00,Card,Delhi,North
+RS003,S001,BigMart Mumbai,CA001,TEST01,P103,Surf Excel 2kg,Household,HUL,2,485,50,2024-01-16,14:30,Cash,Mumbai,West
+RS004,S003,BigMart Bengaluru,CA003,,P104,Colgate Toothpaste,Personal Care,Colgate,5,125,0,2024-01-16,09:00,UPI,Bengaluru,South
+RS005,S004,BigMart Chennai,CA004,C003,P105,Maggi Noodles 12pk,Grocery,Nestle,3,180,15,2024-01-17,13:00,Card,Chennai,South
+RS006,S005,BigMart Hyderabad,CA005,C004,P106,Dettol Soap 4pk,Personal Care,Dettol,4,-99,0,2024-01-17,15:30,Cash,Hyderabad,South
+RS007,S001,BigMart Mumbai,CA002,C005,P107,Tata Tea 500g,Beverages,Tata,2,220,10,2024-01-18,10:00,UPI,Mumbai,West
+RS008,S002,BigMart Delhi,CA003,C006,,Fortune Sunflower Oil 1L,Grocery,Fortune,3,165,0,2024-01-18,11:30,Card,Delhi,North
+RS009,S003,BigMart Bengaluru,CA004,,P108,Aashirvaad Atta 10kg,Grocery,ITC,1,450,25,2024-01-19,09:30,Cash,Bengaluru,South
+RS010,S004,BigMart Chennai,CA005,C007,P109,Dove Shampoo 400ml,Personal Care,Dove,2,349,30,2024-01-19,14:00,UPI,Chennai,South
+RS011,S005,BigMart Hyderabad,CA001,C008,P110,Britannia Biscuits,Snacks,Britannia,,45,0,2024-01-20,10:30,Card,Hyderabad,South
+RS012,S001,BigMart Mumbai,CA002,TEST02,P101,Basmati Rice 5kg,Grocery,India Gate,4,299,40,2024-01-20,11:00,Cash,Mumbai,West
+RS013,S002,BigMart Delhi,CA003,C009,P111,Vim Dish Wash Bar,Household,HUL,6,35,0,2024-01-21,09:00,UPI,Delhi,North
+RS014,S003,BigMart Bengaluru,CA004,C010,P112,Parle-G Biscuit,Snacks,Parle,,10,0,2024-01-21,13:30,Card,Bengaluru,South
+RS015,S004,BigMart Chennai,CA005,C011,P113,Lifebuoy Soap 3pk,Personal Care,HUL,3,120,15,2024-01-22,10:00,Cash,Chennai,South
+RS016,S005,BigMart Hyderabad,CA001,,P114,Kurkure 5pk,Snacks,PepsiCo,5,125,0,2024-01-22,14:30,UPI,Hyderabad,South
+RS017,S001,BigMart Mumbai,CA002,C012,P115,Nescafe Coffee 200g,Beverages,Nestle,1,480,50,2024-01-23,11:00,Card,Mumbai,West
+RS018,S002,BigMart Delhi,CA003,C013,P106,Dettol Soap 4pk,Personal Care,Dettol,2,99,0,2024-01-23,09:30,Cash,Delhi,North
+RS019,S003,BigMart Bengaluru,CA004,TEST03,P107,Tata Tea 500g,Beverages,Tata,3,220,30,2024-01-24,10:00,UPI,Bengaluru,South
+RS020,S004,BigMart Chennai,CA005,C014,P108,Aashirvaad Atta 10kg,Grocery,ITC,2,450,25,2024-01-24,13:00,Card,Chennai,South
+RS021,S005,BigMart Hyderabad,CA001,C015,P109,Dove Shampoo 400ml,Personal Care,Dove,1,349,0,2024-01-25,11:30,Cash,Hyderabad,South
+RS022,S001,BigMart Mumbai,CA002,C016,P116,Good Day Biscuits,Snacks,Britannia,4,55,0,2024-01-25,09:00,UPI,Mumbai,West
+RS023,S002,BigMart Delhi,CA003,,P104,Colgate Toothpaste,Personal Care,Colgate,3,125,10,2024-01-26,14:00,Card,Delhi,North
+RS024,S003,BigMart Bengaluru,CA004,C017,P117,Horlicks 500g,Beverages,GSK,,285,0,2024-01-26,10:30,Cash,Bengaluru,South
+RS025,S004,BigMart Chennai,CA005,C018,P110,Britannia Biscuits,Snacks,Britannia,6,45,5,2024-01-27,11:00,UPI,Chennai,South
